@@ -5,5 +5,106 @@
   },
   "properties" : {
     "grid-size" : "regular"
-  }
+  },
+  "stickers" : [
+    {
+      "filename" : "claude-code.sticker"
+    },
+    {
+      "filename" : "reset.sticker"
+    },
+    {
+      "filename" : "mistral.sticker"
+    },
+    {
+      "filename" : "safeclaw.sticker"
+    },
+    {
+      "filename" : "qwen-ditto.sticker"
+    },
+    {
+      "filename" : "distillation.sticker"
+    },
+    {
+      "filename" : "soul-md.sticker"
+    },
+    {
+      "filename" : "anthropic-wanted.sticker"
+    },
+    {
+      "filename" : "apple-intelligence-delay.sticker"
+    },
+    {
+      "filename" : "deepseek-aha.sticker"
+    },
+    {
+      "filename" : "rag-dead-alive.sticker"
+    },
+    {
+      "filename" : "vibe-pr.sticker"
+    },
+    {
+      "filename" : "pliny.sticker"
+    },
+    {
+      "filename" : "coming-weeks.sticker"
+    },
+    {
+      "filename" : "google-translate.sticker"
+    },
+    {
+      "filename" : "ai-domain.sticker"
+    },
+    {
+      "filename" : "bg-indigo-500.sticker"
+    },
+    {
+      "filename" : "human-coded.sticker"
+    },
+    {
+      "filename" : "tab.sticker"
+    },
+    {
+      "filename" : "anthropic.sticker"
+    },
+    {
+      "filename" : "grok.sticker"
+    },
+    {
+      "filename" : "deepseek.sticker"
+    },
+    {
+      "filename" : "ollama.sticker"
+    },
+    {
+      "filename" : "agents-md.sticker"
+    },
+    {
+      "filename" : "pelican.sticker"
+    },
+    {
+      "filename" : "yc.sticker"
+    },
+    {
+      "filename" : "gemini.sticker"
+    },
+    {
+      "filename" : "gpt-trademark.sticker"
+    },
+    {
+      "filename" : "closeai.sticker"
+    },
+    {
+      "filename" : "ghibli.sticker"
+    },
+    {
+      "filename" : "strawberry.sticker"
+    },
+    {
+      "filename" : "bouncing-ball-test.sticker"
+    },
+    {
+      "filename" : "mlx.sticker"
+    }
+  ]
 }

@@ -12,6 +12,12 @@
   },
   "files": [
     {
+      "path": "LICENSE-llm-things.txt",
+      "target-membership": [
+        "LLMThings/resources",
+      ],
+    },
+    {
       "path": "LLMThings StickerPackExtension/Stickers.xcstickers",
       "target-membership": [
         "LLMThings/resources",
@@ -47,7 +53,6 @@
         "ASSETCATALOG_COMPILER_APPICON_NAME": "iMessage App Icon",
         "CODE_SIGN_STYLE": "Automatic",
         "CURRENT_PROJECT_VERSION": "1",
-        "DEVELOPMENT_TEAM": "3XN8RD2554",
         "GENERATE_INFOPLIST_FILE": "YES",
         "INFOPLIST_FILE": "LLMThings/Info.plist",
         "INFOPLIST_KEY_NSStickerSharingLevel": "OS",
@@ -70,7 +75,6 @@
         "ASSETCATALOG_COMPILER_APPICON_NAME": "iMessage App Icon",
         "CODE_SIGN_STYLE": "Automatic",
         "CURRENT_PROJECT_VERSION": "1",
-        "DEVELOPMENT_TEAM": "3XN8RD2554",
         "GENERATE_INFOPLIST_FILE": "YES",
         "INFOPLIST_FILE": "LLMThings StickerPackExtension/Info.plist",
         "INFOPLIST_KEY_NSStickerSharingLevel": "OS",
@@ -118,7 +122,6 @@
     "COPY_PHASE_STRIP": "NO",
     "DEBUG_INFORMATION_FORMAT[config=Debug]": "dwarf",
     "DEBUG_INFORMATION_FORMAT[config=Release]": "dwarf-with-dsym",
-    "DEVELOPMENT_TEAM": "3XN8RD2554",
     "ENABLE_NS_ASSERTIONS[config=Release]": "NO",
     "ENABLE_STRICT_OBJC_MSGSEND": "YES",
     "ENABLE_TESTABILITY[config=Debug]": "YES",
